@@ -1,0 +1,1 @@
+Survivor.io Is a adventure game that can be played on Android and PC. If you're gamer, you can [download MOD APK of Survivor game on PC](https://survivorioapkpro.com/survivor-io-mod-apk-for-pc/) to enjoy it on larger screen.
